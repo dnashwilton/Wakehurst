@@ -106,8 +106,8 @@ The colour scheme was chosen to compliment Wakehurst Place and Kew Gardens. Most
 # Typography
 
 Old English Text MT, Sans-Serif for navigation and h1 headings.
-Avenir Next LT Demi bold, Sans-Serif for h2, h3 and h4 headings.
-Calibri, Sans-Serif for paragraph text.
+Calibri, "Trebuchet MS", sans-serif for h2, h3 and h4 headings.
+Calibri, "Trebuchet MS", sans-serif for paragraph text.
 
 # Imagery
 
