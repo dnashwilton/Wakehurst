@@ -54,7 +54,7 @@ hr {
 
 /* Stables Restaurant */
 
-#mansion2 {
+#cafe {
   width: 700px;
   height: auto;
   display: flex;
@@ -71,8 +71,8 @@ hr {
   flex-direction: row;
   align-self: flex-end;
   justify-content: flex-between;
-  flex: 1; */
-}
+  flex: 1; 
+}*/
 
 /* Nav */
 
