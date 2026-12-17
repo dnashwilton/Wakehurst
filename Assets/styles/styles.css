@@ -85,11 +85,17 @@ nav {
     sans-serif;
   font-size: 2rem;
 }
-
 a, a:visited{
   text-decoration: none;
   color: #a2ac94 ;
 }
+
+a:hover {
+  color: #d4c9c1;
+  background-color: #a2ac94;
+}
+
+
 
 /* .cafe {
   background-color: bisque;
