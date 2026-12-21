@@ -87,7 +87,7 @@ a:hover {
 
 /* Views of Wakehurst Gardens */
 
-.subhead1 {
+.subhead {
   display: flex;
   justify-content: center;
   /* color: #a2ac94; */
@@ -101,7 +101,13 @@ a:hover {
   background-color: #cbccbc; /*hex colour*/
 }
 
-.gardens, .glowwild25{
+.glowwild25 {
+   height: 140px;
+  padding: 5px;
+  margin: 50px;
+}
+
+.gardens {
   height: 150px;
   padding: 5px;
   margin: 50px;
@@ -109,14 +115,14 @@ a:hover {
 
 /* The Loder Valley, Lake and the Wetlands */
 
-.subhead2 {
+/* .subhead2 {
   display: flex;
   justify-content: center;
-}
+} */
 
 /* Colours of Text */
 
-.subhead1, #title {
+.subhead, #title {
   color: #a2ac94;
 }
 
