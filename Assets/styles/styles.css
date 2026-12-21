@@ -101,7 +101,7 @@ a:hover {
   background-color: #cbccbc; /*hex colour*/
 }
 
-.gardens {
+.gardens, .glowwild25{
   height: 150px;
   padding: 5px;
   margin: 50px;
