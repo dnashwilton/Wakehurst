@@ -130,6 +130,7 @@ footer {
    display: flex;
   justify-content: space-evenly;
   background-color: #404c24;
+  color: #d4c9c1;
   padding: 20px;
 }
 
