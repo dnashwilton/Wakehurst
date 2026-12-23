@@ -20,64 +20,70 @@
     <br />
     <h1 id="title">Comments</h1>
     <br /><br />
+    <form action="https://formdump.codeinstitute.net" method="post">
+      <fieldset>
+        <legend>Contact Details</legend>
+        <label>Name: <br /><input type="text" name="name" /></label> <br />
+        <label>Email: <br /><input type="text" name="email" /></label> <br />
+        <label>Mobile:: <br /><input type="text" name="mobile" /></label> <br />
+        <label>Telephone: <br /><input type="text" name="telephone" /></label>
+      </fieldset>
+      <br /><br />
 
-    <fieldset>
-      <legend>Contact Details</legend>
-      <label>Name: <br /><input type="text" name="name" /></label> <br />
-      <label>Email: <br /><input type="text" name="email" /></label> <br />
-      <label>Mobile:: <br /><input type="text" name="mobile" /></label> <br />
-      <label>Telephone: <br /><input type="text" name="telephone" /></label>
-    </fieldset>
-    <br /><br />
+      <fieldset>
+        <legend>Gender</legend>
+        <input id="female" type="radio" name="gender" value="f" />
+        <label for="female">Female</label>
+        <input id="male" type="radio" name="gender" value="m" />
+        <label for="male">Male</label>
+      </fieldset>
+      <br /><br />
 
-    <fieldset>
-      <legend>Gender</legend>
-      <input id="female" type="radio" name="gender" value="f" />
-      <label for="female">Female</label>
-      <input id="male" type="radio" name="gender" value="m" />
-      <label for="male">Male</label>
-    </fieldset>
-    <br /><br />
-
-    <fieldset>
-      <legend>How satisfied are you with Kew Gardens at Wakehurst:</legend>
-      <input type="radio" name="genre" value="very-unsatisfied" />Very
-      Unsatisfied
-      <input type="radio" name="genre" value="unsatisfed" />Unsatisfied
-      <input type="radio" name="genre" value="satisfied" />Satisfied
-      <input type="radio" name="genre" value="very-satisfied" />Very Satisfied
-      <input type="radio" name="genre" value="unsure" />Unsure
-    </fieldset>
-    <br /><br />
-    <fieldset>
-      <legend>Please select your favourite areas in Wakehurst Kew:</legend>
-      <input type="checkbox" name="service" value="visitor-centre" />Visitor
-      Centre <input type="checkbox" name="service" value="restuarant" />Stables
-      Restuarant
-      <input type="checkbox" name="service" value="winter-gardens" />Winter
-      Gardens
-      <input type="checkbox" name="service" value="childrens-gardens" />Children
-      Gardens <input type="checkbox" name="service" value="woods" />Woods
-      <input type="checkbox" name="service" value="boardwalk" />Boardwalk
-      <input type="checkbox" name="service" value="water-gardens" />Water
-      Gardens <input type="checkbox" name="service" value="msb" />Millennium
-      Seed bank
-      <input type="checkbox" name="service" value="kitchen-gardens" />Kitchen
-      Gardens
-      <input type="checkbox" name="service" value="asian-gardens" />Asian
-      Gardens
-    </fieldset>
-    <br /><br />
-    <fieldset>
-      <legend>What do you think of Wakehurst?</legend>
-      <textarea
-        name="comments"
-        id="wakehurst"
-        cols="30"
-        rows="10"
-        placeholder="Please enter your comment. . . "
-      ></textarea>
-    </fieldset>
+      <fieldset>
+        <legend>How satisfied are you with Kew Gardens at Wakehurst:</legend>
+        <input type="radio" name="genre" value="very-unsatisfied" />Very
+        Unsatisfied
+        <input type="radio" name="genre" value="unsatisfed" />Unsatisfied
+        <input type="radio" name="genre" value="satisfied" />Satisfied
+        <input type="radio" name="genre" value="very-satisfied" />Very Satisfied
+        <input type="radio" name="genre" value="unsure" />Unsure
+      </fieldset>
+      <br /><br />
+      <fieldset>
+        <legend>Please select your favourite areas in Wakehurst Kew:</legend>
+        <input type="checkbox" name="service" value="visitor-centre" />Visitor
+        Centre
+        <input type="checkbox" name="service" value="restuarant" />Stables
+        Restuarant
+        <input type="checkbox" name="service" value="winter-gardens" />Winter
+        Gardens
+        <input
+          type="checkbox"
+          name="service"
+          value="childrens-gardens"
+        />Children Gardens
+        <input type="checkbox" name="service" value="woods" />Woods
+        <input type="checkbox" name="service" value="boardwalk" />Boardwalk
+        <input type="checkbox" name="service" value="water-gardens" />Water
+        Gardens <input type="checkbox" name="service" value="msb" />Millennium
+        Seed bank
+        <input type="checkbox" name="service" value="kitchen-gardens" />Kitchen
+        Gardens
+        <input type="checkbox" name="service" value="asian-gardens" />Asian
+        Gardens
+      </fieldset>
+      <br /><br />
+      <fieldset>
+        <legend>What do you think of Wakehurst?</legend>
+        <textarea
+          name="comments"
+          id="wakehurst"
+          cols="30"
+          rows="10"
+          placeholder="Please enter your comment. . . "
+        ></textarea>
+      </fieldset>
+    </form>
     <footer>
       <h3>Find us on</h3>
 
