@@ -3,9 +3,18 @@
   padding: 0;
 }
 
+:root {
+  --bgbody:#d4c9c1; 
+  --cafe: #cbccbc;
+  --hr: #a2ac94;
+  --heading: #a2ac94;
+  --gardens: #cbccbc;
+  --footer: #404c24;
+}
+
 body {
   margin: 25px;
-  background-color: #d4c9c1;
+  background-color: var(--bgbody);
 }
 
 /* Fonts */
@@ -24,7 +33,6 @@ p, h2, h3, h4 {
     calibri,
     sans-serif;
   font-size: 4rem;
-  /* color: #a2ac94; */
 }
 
 /* Section Separators */
@@ -33,7 +41,7 @@ hr {
   width: 50%; /* Reduce width so it can be centered */
   margin: 20px auto; /* Auto left/right margins center it */
   border: none; /* Remove default border */
-  border-top: 2px solid #333; /* Custom line style */
+  border-top: 2px solid var(--hr); /* Custom line style */
 }
 
 /* Picture of Wakehurst Place */
@@ -61,7 +69,7 @@ hr {
   justify-content: space-between;
   flex-direction: column;
   flex: 1;
-  background-color: #cbccbc;
+  background-color: var(--cafe)
 }
 
 /* Nav */
@@ -81,8 +89,8 @@ a, a:visited{
 }
 
 a:hover {
-  color: #d4c9c1;
-  background-color: #a2ac94;
+  color: var(--bgbody);
+  background-color: var(--heading);
 }
 
 /* Views of Wakehurst Gardens */
@@ -90,7 +98,6 @@ a:hover {
 .subhead {
   display: flex;
   justify-content: center;
-  /* color: #a2ac94; */
 }
 
 #gardens {
@@ -98,7 +105,7 @@ a:hover {
   /* justify-content: space-between; */
   flex-wrap: wrap;
   /*gap: 10px;*/
-  background-color: #cbccbc; /*hex colour*/
+  background-color: var(--gardens); /*hex colour*/
 }
 
 .glowwild25 {
@@ -115,22 +122,17 @@ a:hover {
 
 /* The Loder Valley, Lake and the Wetlands */
 
-/* .subhead2 {
-  display: flex;
-  justify-content: center;
-} */
-
 /* Colours of Text */
 
 .subhead, #title {
-  color: #a2ac94;
+  color: var(--heading);
 }
 
 footer {
    display: flex;
   justify-content: space-evenly;
-  background-color: #404c24;
-  color: #d4c9c1;
+  background-color: var(--footer);
+  color: var(--bgbody);
   padding: 20px;
 }
 
