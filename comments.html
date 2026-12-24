@@ -87,15 +87,17 @@
         </p>
         <br />
         <p>
-          Would you visit again?
-          <br />
+          <fieldset>
+            <legend>Would you visit again?</legend>
           <label> <input type="radio" name="rating" id="yes" />Yes </label>
           <label> <input type="radio" name="rating" id="no" />No </label>
           <label> <input type="radio" name="rating" id="maybe" />Maybe </label>
         </p>
+          </fieldset>       
         <br />
-        <p>
-          <label for="comments">Comments:</label> <br />
+        <fieldset>
+          <legend>Comments</legend>
+              <label for="comments" id="hidden">Comments:</label> <br />
           <textarea
             rows="4"
             cols="40"
@@ -103,13 +105,14 @@
             placeholder="Please enter your comment. . . "
           ></textarea>
         </p>
+        </fieldset>
+        <p>
         <br />
-        <label
+        <fieldset>  <label
           ><input type="checkbox" name="subscribe" />Sign me up for email
           updates</label
         ><br />
-        <input type="submit" value="Submit review" />
-
+        <input type="submit" value="Submit review" /></fieldset>
         <br /><br />
       </fieldset>
     </form>
