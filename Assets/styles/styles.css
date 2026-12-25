@@ -121,6 +121,24 @@ a:hover {
   margin: 50px;
 }
 
+.poem {
+  float: right;
+  border-top: 2px solid var(--hr);
+  border-bottom: 2px solid var(--hr);
+  padding: 10px;
+  margin: 10px;
+}
+
+.target {
+  color: #000000;
+  text-decoration: underline;
+}
+
+/* .target:hover {
+    color: var(--bgbody);
+  background-color: var(--heading);
+} */
+
 /* The Loder Valley, Lake and the Wetlands */
 
 /* Colours of Text */
