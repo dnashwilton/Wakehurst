@@ -106,7 +106,7 @@ a:hover {
   /* justify-content: space-between; */
   flex-wrap: wrap;
   /*gap: 10px;*/
-  background-color: var(--gardens); /*hex colour*/
+  /* background-color: var(--gardens); hex colour */
 }
 
 .glowwild25 {
@@ -119,6 +119,19 @@ a:hover {
   height: 150px;
   padding: 5px;
   margin: 50px;
+}
+
+/* Today at Wakehurst Page */
+
+.summer {
+  width: 100px;
+  float: left;
+  padding-right: 20px;
+}
+
+.meadow {
+padding-top: 20px;
+padding-bottom: 10px; 
 }
 
 .poem {
