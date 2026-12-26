@@ -129,6 +129,10 @@ a:hover {
   margin: 10px;
 }
 
+blockquote  {
+  font-size: 120%;
+}
+
 .target {
   color: #000000;
   text-decoration: underline;
