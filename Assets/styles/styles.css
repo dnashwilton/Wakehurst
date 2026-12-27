@@ -153,16 +153,31 @@ blockquote  {
 
 /* Early History */
 
-#meso {
+/* images */
+
+#meso, #bronze {
     display: flex;
  justify-content: space-evenly;
 }
 
-.meso {
+.meso .bronze {
  height: 300px;
  padding: 5px;
  margin: 10px;
  }
+
+ .bronze {
+width: 300px;
+ padding: 5px;
+ margin: 10px;
+ }
+
+ /* h2 headings */
+
+ .period {
+  text-decoration: underline;
+ }
+
 
  /* .era {
   width: 150px;
