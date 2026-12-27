@@ -11,6 +11,9 @@
   --heading: #a2ac94;
   --gardens: #cbccbc;
   --footer: #404c24;
+  --nk: #3e4437;
+  --bghistory: #cbccbc;
+
 }
 
 body {
@@ -151,7 +154,7 @@ blockquote  {
   text-decoration: underline;
 }
 
-/* Early History */
+/* Early History Page */
 
 /* images */
 
@@ -189,13 +192,18 @@ width: 300px;
  }
 
 
+
  /* .era {
   width: 150px;
  padding: 5px;
  margin: 10px;
  } */
 
+/* History of Wakehurst Masion */
 
+.history {
+  background-color: var(--bghistory);
+}
 
 /* The Loder Valley, Lake and the Wetlands */
 
