@@ -191,14 +191,6 @@ width: 300px;
   text-decoration: underline;
  }
 
-
-
- /* .era {
-  width: 150px;
- padding: 5px;
- margin: 10px;
- } */
-
 /* History of Wakehurst Masion */
 
 .history {
@@ -227,6 +219,15 @@ legend {
 
 #hidden {
   visibility: hidden;
+}
+
+/* maps */
+
+.maps {
+  /* display: flex;
+  justify-content: flex-end; */
+width: 1250px;
+padding: 10px;
 }
 
 /* No errors found 10/10/2026 */
