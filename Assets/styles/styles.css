@@ -151,6 +151,27 @@ blockquote  {
   text-decoration: underline;
 }
 
+/* Early History */
+
+#meso {
+    display: flex;
+ justify-content: space-evenly;
+}
+
+.meso {
+ height: 300px;
+ padding: 5px;
+ margin: 10px;
+ }
+
+ /* .era {
+  width: 150px;
+ padding: 5px;
+ margin: 10px;
+ } */
+
+
+
 /* The Loder Valley, Lake and the Wetlands */
 
 /* Colours of Text */
