@@ -155,12 +155,12 @@ blockquote  {
 
 /* images */
 
-#meso, #bronze {
+#meso, #bronze, #roman {
     display: flex;
  justify-content: space-evenly;
 }
 
-.meso .bronze {
+.meso {
  height: 300px;
  padding: 5px;
  margin: 10px;
@@ -170,6 +170,16 @@ blockquote  {
 width: 300px;
  padding: 5px;
  margin: 10px;
+ }
+
+ .roman {
+  height: 300px;
+  padding: 5px;
+  margin: 10px;
+ }
+
+ .centre {
+  text-align: center;
  }
 
  /* h2 headings */
