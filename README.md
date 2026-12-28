@@ -51,28 +51,40 @@ Features
 # Future Features
 
 Placing text regarding information about the restaurant and cafés on a seperate area when viewed on Tablet or Iphone.
+
 Placing images in one column when viewed on Tablets and Iphone.
+
 Responsive navigation bar for Tablet and Iphone.
+
 Contact information for Wakehurst Place.
+
 Updating the name field in the comments page to exclude numbers.
 
 [Top of Page]
 
 # UX
 
-to be described
+to be described.
+
+[Top of Page]
 
 # Site Purpose
 
 To provide upto date information of Wakehurst Place and Kew Gardens with external links to the website of Wakehurst.
 
+[Top of Page]
+
 # Site Goal
 
 To keep the visitors updated with new attractions and future events.
 
+[Top of Page]
+
 # Visitors
 
 Visitors can see some of the views of the landscape of Wakehurst Place and the surrounding landscape.
+
+[Top of Page]
 
 # Communication
 
@@ -80,62 +92,111 @@ The individual people which complete the Comments form are able to give their vi
 
 The personal information taken will be safeguarded and will used for demographic purposes.
 
+[Top of Page]
+
 # User Goals
 
 To find what new attractions there are at Wakehurst and where to go with the Maps.
+
+[Top of Page]
+
 The site can be used to obtain upto date information from other websites.
+
+[Top of Page]
+
 The ability to navigation between pages on all devices easily.
+
+[Top of Page]
+
 To be motivated to find out about Wakehurst Place if the mansion or part of the gardens are closed.
+
+[Top of Page]
+
 The responsive design can be viewed on other devices other than laptops and Monitors.
+
+[Top of Page]
 
 # Site Adminstrator Goals.
 
 To keep the sight up to date.
+
 To keep the images up to date and relevant.
+
 To obtain visitor feedback with the contact form.
-Top of Page
+
+[Top of Page]
 
 # Design
 
 To give the viewer some information about Wakehurst Place
 
+[Top of Page]
+
 # The Colour Scheme
 
 The colour scheme was chosen to compliment Wakehurst Place and Kew Gardens. Most of the colours were used and the background colour #d4c9c1 was used.
 
+[Top of Page]
+
 # Forest Colours
 
-![Forest Colours](<Assets/readmd/Forest Colours.webp>)
+![Forest Colours](Assets/readmd/Forest Colours.webp)
+
+[Top of Page]
 
 # Typography
 
 Old English Text MT, Sans-Serif for navigation and h1 headings.
+
 Calibri, "Trebuchet MS", sans-serif for h2, h3 and h4 headings.
+
 Calibri, "Trebuchet MS", sans-serif for paragraph text.
+
+[Top of Page]
 
 # Imagery
 
 All images were taken by myself with the exception of the images on the pages of the early history and History of the Mansion. The images on the early history page downloaded from Google. The map of 1600's on the History of the Mansion was downloaded from Kew's site.The images were selected to support the information presented on the relevant pages.
 
+[Top of Page]
+
 ## Home Page
 
 ![Home Page](/Assets/readmd/home_page.webp)
 
+[Top of Page]
+
 ## Early History Page
 
-## Today at Wakehurst Page
+[Top of Page]
 
 ## Today at Wakehurst Page
 
-## History of the Mansion Page
+[Top of Page]
+
+## Today at Wakehurst Page
+
+[Top of Page]
 
 ## History of the Mansion Page
+
+[Top of Page]
+
+## History of the Mansion Page
+
+[Top of Page]
 
 # Comments Page
 
+[Top of Page]
+
 ## Comments Page
 
-## Maps Page
+[Top of Page]
+
+# Maps Page
+
+[Top of Page]
 
 ## Maps of Wakehurst Page
 
@@ -143,11 +204,11 @@ All images were taken by myself with the exception of the images on the pages of
 
 # Testing
 
-# Manual Testing
+## Manual Testing
 
-The website was continually updated as it was developed. I tried to use the dev tools while using Code Institute’s gitpod on Chrome. It would not be successful each time, as I had to change the password each time I tried to use Chrome.
+The website was continually updated as it was developed. I tried to use the dev tools on Chrome but was not successful. i will ask someone more experienced later next year.
 
-The only time I was successful was when I copied and pasted the html and css code onto the html and css sheets on Visual Studio 2022 and saved everything. I right-clicked the index.html and deployed Chrome, Opera and Firefox.
+The only time I was successful was when I copied and pasted the html and css code onto the html and css sheets on Visual Studio 2022 and saved everything. I right-clicked the index.html and was not successful when using Lightroom in Chrome.
 
 Tested the comments page with and without inputs in all fields.
 
@@ -163,9 +224,13 @@ Website to be tested in Firefox, Opera, Edge and Chrome.
 
 Unable to produce a report at this time.
 
+[Top of Page]
+
 ## Lighthouse scores
 
 Unable to produce a report at this time.
+
+[Top of Page]
 
 ## Early History Page
 
@@ -179,6 +244,8 @@ Unable to produce a report at this time.
 
 Unable to produce a report at this time.
 
+[Top of Page]
+
 ## History of the Mansion Page
 
 Unable to produce a report at this time.
@@ -187,62 +254,116 @@ Unable to produce a report at this time.
 
 Unable to produce a report at this time.
 
+[Top of Page]
+
 ## Comments Page
 
 Unable to produce a report at this time.
+
+[Top of Page]
 
 ## Lighthouse scores
 
 Unable to produce a report at this time.
 
+[Top of Page]
+
 ## Maps Page
 
 Unable to produce a report at this time.
 
+[Top of Page]
+
 # Navigation Menu
 
-The relevant page will open
-Clicked each menu link
-Taken to selected Page
+The relevant page will open.
+
+Clicked each menu link.
+
+Taken to selected Page.
+
+[Top of Page]
 
 ## Social Link icons
 
-External links will open
-Click on name
-Taken to selected site in new tab
+External links will open.
+
+Click on name.
+
+Taken to selected site in new tab.
+
+[Top of Page]
 
 ## Required form fields
 
 If the required field are left blank, the form will not submit. The fields will display messsages
-Incomplete form
-A message will be displayed to make sure the correct information is filled in
+"Incomplete form".
+
+A message will be displayed to make sure the correct information is filled in.
+
+[Top of Page]
 
 ## Form submit button
 
-When the submit button is pressed, the form submits
-Complete form and click button
-Information is sent and form cleared ready for more inputs
-Validation Testing
+When the submit button is pressed, the form submits.
+
+Complete form and click button.
+
+Information is sent and form cleared ready for more inputs.
+
+Validation Testing.
+
+[Top of Page]
 
 # HTML
 
-Some errors were found but corrected while on the official W3C Validator.
-CSS
+First W3C check ok 09/10/2026.
 
-One error was found but corrected while on the official (Jigsaw) Validator.
-Bugs
+All ok for correcting code 10/10/2026.
+
+W3C check. </div> missing before </body>. Corrected and all correct 12/10/2026.
+
+W3C check. Changed <div> & </div> to <section> & </section>. Removed additional <div> & </div>. All correct 19/10/2026.
+
+W3C check. Advised to use h2 to h6 heading tags instead of h1 tags 22/11/2026.
+
+No further checks made due to cyber attack on W3C site.
+
+[Top of Page]
+
+## CSS
+
+No errors found 10/10/2026.
+
+Error found. Curly Bracket in comments. Amended and problem solved 11/10/2026.
+
+W3C check. Changed flex-box coding and now passed check 12/10/2026.
+
+W3C check. Changed padding to 5px. commented out gap. Passed all checks 19/11/2026.
+
+W3C check. Amended <a></a> tag to show text-decoration = none. Passed all checks 22/11/2026.
+
+No further checks made due to cyber attack on W3C site.
+
+[Top of Page]
+
+## Bugs
+
 Earlier in the testing phase, I found that was found in the correct place but was not. I found was below
 
 . When I switched them to their correct alignment, W3C Validator passed the code.
+
 I slipped a piece of code into the css sheet and commit it. I realised what happened and corrected the error. W3C css validator caught a missing '}'. I relplaced the '}' and the error was corrected.
 
 During the development of the website, I always had a local copy of the website I could refer to when needed. When issues arose, I looked through books on HTML and CSS to confirm ideas I knew could correct the problem or take the suggestions in the books so that the website would function better and the coding would be easy to read.
 
-I could not confirm that the website was working correctly on an iPhone or tablet needed for the course. I have a Galaxy Tab and phone. The website on my tablet and phone reacts the same as when I simulate the tablet and iPhone on the laptop.
+I could not confirm that the website was working correctly on an iPhone or tablet needed for the course. I have a Galaxy Tab and phone. I have yet to display the website to tablet and phone.
 
 [Top of Page]
 
 # Technologies Used
+
+[Top of Page]
 
 ## Main Languages Used
 
@@ -255,9 +376,9 @@ Gitpod to create my HTML files and CSS styles sheet before committing and pushin
 
 GitHub to store my repository for submission.
 
-Affinity Designer to make the primary look for each page.
+Affinity by Canva to make the primary look for each page.
 
-Affinity Photo to design the main picture with the inserts of the project’s home page projected onto the screen of the electronic devices.
+Affinity by Canva to develope the majority of RAW photos taken on Pantax K70 with 35 - 70 mm and 70 - 200 mm zoom lens. I also used a Canon 1300d with 18 - 200 mm zoom lens to take the rest of the RAW photos and the four videos on the index.html.
 
 Basic Markdown cheat sheets to complete the Readme file.
 
