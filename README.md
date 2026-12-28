@@ -117,7 +117,7 @@ The blocks of white are picture holders
 
 ## Home Page
 
-![Home Page](Assets/readmd/wakehurst_home_page.webp)
+![Home Page](/Assets/readmd/home_page.webp)
 
 ## Pre-history Page
 
