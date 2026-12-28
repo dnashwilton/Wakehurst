@@ -161,23 +161,43 @@ Website to be tested in Firefox, Opera, Edge and Chrome.
 
 ## Index Page
 
+Unable to produce a report at this time.
+
 ## Lighthouse scores
+
+Unable to produce a report at this time.
 
 ## Early History Page
 
+Unable to produce a report at this time.
+
 # Lighthouse scores
 
+Unable to produce a report at this time.
+
 ## Lighthouse scores
+
+Unable to produce a report at this time.
 
 ## History of the Mansion Page
 
+Unable to produce a report at this time.
+
 ## Lighthouse scores
+
+Unable to produce a report at this time.
 
 ## Comments Page
 
+Unable to produce a report at this time.
+
 ## Lighthouse scores
 
+Unable to produce a report at this time.
+
 ## Maps Page
+
+Unable to produce a report at this time.
 
 # Navigation Menu
 
@@ -188,7 +208,7 @@ Taken to selected Page
 ## Social Link icons
 
 External links will open
-Click on icon
+Click on name
 Taken to selected site in new tab
 
 ## Required form fields
