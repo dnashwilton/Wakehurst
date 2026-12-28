@@ -34,19 +34,19 @@ Features
 
 # Existing Features
 
-# Navigation Bar
+## Navigation Bar
 
-# Home Page
+## Home Page
 
-# Early History of Wakehurst Page
+## Early History of Wakehurst Page
 
-# Today at Wakehurst Page
+## Today at Wakehurst Page
 
-# History of Wakehurst Page
+## History of Wakehurst Page
 
-# Comments Page
+## Comments Page
 
-# Maps Page
+## Maps Page
 
 # Future Features
 
@@ -59,6 +59,8 @@ Updating the name field in the comments page to exclude numbers.
 [Top of Page]
 
 # UX
+
+to be described
 
 # Site Purpose
 
@@ -95,6 +97,8 @@ Top of Page
 
 # Design
 
+To give the viewer some information about Wakehurst Place
+
 # The Colour Scheme
 
 The colour scheme was chosen to compliment Wakehurst Place and Kew Gardens. Most of the colours were used and the background colour #d4c9c1 was used.
@@ -111,15 +115,11 @@ Calibri, "Trebuchet MS", sans-serif for paragraph text.
 
 # Imagery
 
-All images were taken by myself with the exception of the images on the pages of the early history and History of the Mansion. Those images were downloaded from Google Images. All images were selected to support the information presented on the relevant pages.
-
-The blocks of white are picture holders
+All images were taken by myself with the exception of the images on the pages of the early history and History of the Mansion. The images on the early history page downloaded from Google. The map of 1600's on the History of the Mansion was downloaded from Kew's site.The images were selected to support the information presented on the relevant pages.
 
 ## Home Page
 
 ![Home Page](/Assets/readmd/home_page.webp)
-
-## Pre-history Page
 
 ## Early History Page
 
@@ -155,7 +155,7 @@ Tested all links on all pages.
 
 Verified the comments form is unable to be submitted with the required information (Name, Email, radio buttons and checkboxs clicked and the comments section).
 
-Website tested in Firefox, Opera, Edge and Chrome.
+Website to be tested in Firefox, Opera, Edge and Chrome.
 
 # Lighthouse scores
 
