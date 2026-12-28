@@ -64,6 +64,12 @@ hr {
   align-items: center; /* Vertical centering */
 }
 
+.price {
+    display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
 /* Stables Restaurant */
 
 #cafe {
@@ -104,7 +110,7 @@ a:hover {
   justify-content: center;
 }
 
-#gardens {
+#gardens #interior {
   display: flex;
   /* justify-content: space-between; */
   flex-wrap: wrap;
@@ -158,12 +164,12 @@ blockquote  {
 
 /* images */
 
-#meso, #bronze, #roman {
+#meso, #bronze, #roman, #price {
     display: flex;
  justify-content: space-evenly;
 }
 
-.meso {
+.meso, .roman, .owner, .interior {
  height: 300px;
  padding: 5px;
  margin: 10px;
@@ -175,15 +181,14 @@ width: 300px;
  margin: 10px;
  }
 
- .roman {
-  height: 300px;
-  padding: 5px;
-  margin: 10px;
- }
-
  .centre {
   text-align: center;
  }
+
+ /* #interior {
+    display: flex;
+flex-wrap: wrap;
+ } */
 
  /* h2 headings */
 
@@ -191,10 +196,17 @@ width: 300px;
   text-decoration: underline;
  }
 
-/* History of Wakehurst Masion */
+/* History of Wakehurst Mansion */
 
 .history {
   background-color: var(--bghistory);
+}
+
+.mansion_history {
+  width: 275px;
+  float: right;
+ /* margin:40px; */
+  /* margin-top: 10px; */
 }
 
 /* The Loder Valley, Lake and the Wetlands */
@@ -224,8 +236,6 @@ legend {
 /* maps */
 
 .maps {
-  /* display: flex;
-  justify-content: flex-end; */
 width: 1250px;
 padding: 10px;
 }
