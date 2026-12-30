@@ -168,6 +168,8 @@ All images were taken by myself with the exception of the images on the pages of
 
 ## Early History Page
 
+![Early History Page](/Assets/readmd/early-history.webp)
+
 [Top of Page]
 
 ## Today at Wakehurst Page
