@@ -178,15 +178,9 @@ All images were taken by myself with the exception of the images on the pages of
 
 [Top of Page]
 
-## Today at Wakehurst Page
-
-[Top of Page]
-
 ## History of the Mansion Page
 
-[Top of Page]
-
-## History of the Mansion Page
+![History of the Mansion Page](/Assets/readmd/mansion-history.webp)
 
 [Top of Page]
 
