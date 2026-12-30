@@ -184,11 +184,9 @@ All images were taken by myself with the exception of the images on the pages of
 
 [Top of Page]
 
-# Comments Page
-
-[Top of Page]
-
 ## Comments Page
+
+![Comments Page](/Assets/readmd/comments.webp)
 
 [Top of Page]
 
