@@ -190,10 +190,6 @@ All images were taken by myself with the exception of the images on the pages of
 
 [Top of Page]
 
-# Maps Page
-
-[Top of Page]
-
 ## Maps of Wakehurst Page
 
 [Top of Page]
