@@ -174,6 +174,8 @@ All images were taken by myself with the exception of the images on the pages of
 
 ## Today at Wakehurst Page
 
+![Today at Wakehurst Page](/Assets/readmd/wakehurst-today.webp)
+
 [Top of Page]
 
 ## Today at Wakehurst Page
