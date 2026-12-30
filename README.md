@@ -162,37 +162,37 @@ All images were taken by myself with the exception of the images on the pages of
 
 ## Home Page
 
-![Home Page](/Assets/readmd/home_page.webp)
+![Wakehurst website home page with a scenic photograph of the estate, a clear navigation menu, and an inviting introduction to the gardens and mansion](/Assets/readmd/home_page.webp)
 
 [Top of Page]
 
 ## Early History Page
 
-![Early History Page](/Assets/readmd/early-history.webp)
+![Wakehurst website early history page featuring historical text alongside heritage images that outline the estate’s origins and development](/Assets/readmd/early-history.webp)
 
 [Top of Page]
 
 ## Today at Wakehurst Page
 
-![Today at Wakehurst Page](/Assets/readmd/wakehurst-today.webp)
+![Wakehurst website today page showing present-day gardens and visitor attractions with descriptive text and welcoming, nature-focused photographs](/Assets/readmd/wakehurst-today.webp)
 
 [Top of Page]
 
 ## History of the Mansion Page
 
-![History of the Mansion Page](/Assets/readmd/mansion-history.webp)
+![Wakehurst Mansion history page combining historical mansion photographs or illustrations with text describing the building’s past](/Assets/readmd/mansion-history.webp)
 
 [Top of Page]
 
 ## Comments Page
 
-![Comments Page](/Assets/readmd/comments.webp)
+![Wakehurst website comments page presenting a visitor feedback form with fields for names and comments, an email address, response options, and a submit control](/Assets/readmd/comments.webp)
 
 [Top of Page]
 
 ## Maps of Wakehurst Page
 
-[Top of Page]
+![Wakehurst website maps page displaying a map or series of maps that show visitor paths, gardens, and key areas across the estate](/Assets/readmd/wakehurst-maps.webp)
 
 # Testing
 
